@@ -26,4 +26,4 @@ Drivers report using text messages instead of the product to communicate deliver
 Drivers maintain paper manifests 'just in case the app dies.'
 Drivers screenshot routes every morning as a backup when they expect connectivity issues.
 Driver focus group participants stated that speed of core actions matters more than any new feature.
-- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** 02-discovery/RouteLogic Velocity Future State Journey.md
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** 02-discovery/journey-map.md
