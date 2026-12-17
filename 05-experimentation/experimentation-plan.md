@@ -24,13 +24,5 @@
 
 ## Formalize your hypothesis & shipping criteria
 - **Your hypothesis (filled in):** I believe that One-Tap Delivery Completion for Diego, the Delivery Driver, will result in drivers recording deliveries directly in RouteLogic instead of texting or calling dispatch, as measured by a 20-percentage-point improvement versus control in the percentage of successful deliveries completed directly in RouteLogic without confirmation SMS or calls within 28 days. We will protect Core Dispatch CSAT, maintaining it at or above 4.3, throughout the test.
-- **Your shipping criteria (filled in):** We will SHIP if the primary metric improves by ≥20 percentage points versus control, at two-sided p <0.05, and Core Dispatch CSAT remains at or above 4.3 after 28 days, provided the required sample has been reached.
-
-We will ITERATE if the direction is positive but improvement is below 20 percentage points.
-
-We will KILL if a sufficiently powered, valid experiment shows no improvement or a negative effect. We will INVESTIGATE, rather than kill, if the result is inconclusive or the required sample has not been reached.
-
-The read date is fixed at the end of 28 days. No early efficacy decisions will be made; reliability and guardrail issues will still be monitored throughout the test.
-
-The separate initiative target remains 38% completion within 90 days, from a 13% baseline.
+- **Your shipping criteria (filled in):** We will SHIP if the primary metric improves by ≥20 percentage points versus control, at two-sided p <0.05, and Core Dispatch CSAT remains at or above 4.3 after 28 days, provided the required sample has been reached. We will ITERATE if the direction is positive but improvement is below 20 percentage points. We will KILL if a sufficiently powered, valid experiment shows no improvement or a negative effect. We will INVESTIGATE, rather than kill, if the result is inconclusive or the required sample has not been reached. The read date is fixed at the end of 28 days. No early efficacy decisions will be made; reliability and guardrail issues will still be monitored throughout the test. The separate initiative target remains 38% completion within 90 days, from a 13% baseline.
 - **Hardest parameter to define, and did it change your hypothesis? quick debrief:** Sample size was the hardest parameter to define because deliveries repeat within drivers and dispatcher workflows may affect both groups. It did not change the hypothesis, but the preliminary 69 per arm needs validation and may require a longer test.
