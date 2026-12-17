@@ -1,0 +1,31 @@
+# GTM Launch Plan, RouteLogic (B2B)
+
+| Field | Value |
+|---|---|
+| Feature | One-Tap Delivery Completion |
+| Goal | Engagement |
+| Launch tier | M, Targeted |
+
+## Goal & Audience
+- **Goal:** Engagement, Get drivers to complete deliveries in RouteLogic instead of texting or calling dispatch.
+- **Target audience:** Existing RouteLogic drivers who bypass the three-screen completion workflow.
+
+## Launch Tier
+- **M, Targeted**, Focused on changing an existing driver workflow. Launch is conditional on the experiment meeting its shipping criteria.
+
+## Channels
+1. **Owned: In-app introduction at the active stop, showing drivers the simpler completion action where they need it.**
+2. **Owned: _(not filled in)_**
+3. **Owned: _(not filled in)_**
+
+## Enablement & Assets
+Brief in-app copy, a driver quick-start card, and a dispatcher/Support FAQ explaining saved, pending, and synced states. Enablement supports the launch; it is not an additional marketing channel.
+
+## Ownership, Budget & Timeline
+- **Ownership & budget:** PM owns the launch decision; designer owns in-app copy and visuals; engineers own rollout and measurement; CS lead owns account readiness. Assign individual names before launch. Use existing team capacity; no paid-media budget.
+- **Timeline:** Weeks 1–4: experiment across three accounts. Weeks 5–8: conditional rollout. Day 90: review the initiative outcome.
+
+## Success Metrics
+- **Metrics:** In-app completion without confirmation SMS/calls: 13% →38% by day 90; workaround-related contacts: ≥15% reduction; Core Dispatch CSAT: ≥4.3.
+- **Bad signal to watch for:** Drivers see the introduction but keep texting dispatch, or sync problems reduce trust.
+- **Likely post-launch decision:** Iterate if exposure does not translate into use; expand if adoption improves and CSAT holds; pause for reliability or guardrail failures.
